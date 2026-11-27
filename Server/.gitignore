@@ -1,0 +1,20 @@
+# Environment variables (never commit real passwords or JWT secrets)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded user files (keep directory)
+Upload/*
+!Upload/.gitkeep
